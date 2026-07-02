@@ -1,0 +1,9 @@
+# Generated certificates — never commit these
+certs/*.key
+certs/*.crt
+certs/*.csr
+certs/*.srl
+certs/*.ext
+
+# Keep the certs directory itself
+!certs/.gitkeep
